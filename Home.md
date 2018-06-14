@@ -1,1 +1,1 @@
-A repository of resources during preparation for OSCP certification
+A repository of resources for the preparation for OSCP certification
