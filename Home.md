@@ -1,1 +1,1 @@
-OSCP certification preparation: Resources
+OSCP preparation: Resources
